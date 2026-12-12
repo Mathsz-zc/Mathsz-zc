@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Ol%C3%A1%2C%20eu%20sou%20o%20Mathsz&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Estudante%20de%20Sistemas%20de%20Informa%C3%A7%C3%A3o%20%7C%20UFVJM&descAlignY=58&descSize=18" alt="Cabeçalho" />
 
-<a href="https://github.com/Mathsz-zc">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=560&lines=Curioso+por+natureza+%F0%9F%94%8D;Aprendendo+algo+novo+todo+dia+%F0%9F%93%9A;Resolvendo+problemas+com+c%C3%B3digo+%F0%9F%92%BB;Prestativo%2C+dedicado+e+sempre+evoluindo+%F0%9F%9A%80" alt="Frases animadas" />
-</a>
 
 <br/>
 
