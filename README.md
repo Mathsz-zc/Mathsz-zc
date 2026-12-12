@@ -4,7 +4,6 @@
 
 <div align="center">
 
-<img src="https://projectpokemon.org/images/normal-sprite/gengar.gif" width="150" alt="Gengar animado" />
 
 </div>
 
@@ -12,6 +11,7 @@ Me chamo Matheus, atualmente estudo na faculdade de Sistemas de Informação na 
 Amante da tecnologia estou sempre em busca de novos conhecimentos e ideias, procurando novos desafios para aprimorar minhas skills.
 No momento sem experiências relevantes, mas procuro contornar esta situação.
 
+<img src="[https://projectpokemon.org/images/normal-sprite/gengar.gif](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/94.gif)" width="150" alt="Gengar animado" />
 <div align="center">
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=Mathsz-zc&show_icons=true&theme=tokyonight&hide_border=true" alt="Estatísticas" />
