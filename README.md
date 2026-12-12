@@ -1,6 +1,25 @@
+## Eae! Matheus na área! 😉
+
+## Sobre mim
+
 <div align="center">
 
+<img src="https://projectpokemon.org/images/normal-sprite/gengar.gif" width="150" alt="Gengar animado" />
 
+</div>
+
+Me chamo Matheus, atualmente estudo na faculdade de Sistemas de Informação na UFVJM localizada em Diamantina MG.
+Amante da tecnologia estou sempre em busca de novos conhecimentos e ideias, procurando novos desafios para aprimorar minhas skills.
+No momento sem experiências relevantes, mas procuro contornar esta situação.
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Mathsz-zc&show_icons=true&theme=tokyonight&hide_border=true" alt="Estatísticas" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mathsz-zc&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" />
+
+</div>
+
+<div align="center">
 
 <br/>
 
@@ -12,8 +31,7 @@
 
 ---
 
-
-##  Tecnologias e ferramentas
+## Tecnologias e ferramentas
 
 <div align="center">
 
@@ -23,18 +41,7 @@
 
 </div>
 
-
-## 📊 Estatísticas do GitHub
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Mathsz-zc&show_icons=true&theme=tokyonight&hide_border=true" alt="Estatísticas" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mathsz-zc&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" />
-
-</div>
-
-
-##  Vamos conversar?
+## Vamos conversar?
 
 <div align="center">
 
@@ -45,9 +52,5 @@
 -->
 
 <br/>
-
-*"Todo grande programador já foi um iniciante que não desistiu."*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="Rodapé" />
 
 </div>
