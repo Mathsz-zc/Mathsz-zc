@@ -12,15 +12,8 @@
 
 ---
 
-## 👋 Sobre mim
 
-- 🎓 Curso **Sistemas de Informação** na **UFVJM**
-- 🎂 Tenho 21 anos
-- 💡 Gosto de **aprender** e, principalmente, de **resolver problemas**: quando travo em algo, só descanso quando entendo o porquê
-- 🤝 Sou prestativo: se posso ajudar um colega a destravar um código, ajudo
-- 🔭 Sempre curioso, sempre dedicado, e com vontade de entender como as coisas funcionam por baixo dos panos
-
-## 🛠 Tecnologias e ferramentas
+##  Tecnologias e ferramentas
 
 <div align="center">
 
@@ -30,21 +23,6 @@
 
 </div>
 
-## 🚀 Projeto em destaque
-
-### 🏋️ [Projeto Academia POO](https://github.com/Mathsz-zc/Projeto_AcademiaPOO)
-
-Sistema de gerenciamento de academia em **Java**, feito para a disciplina de Programação Orientada a Objetos.
-
-- Agendamento de aulas por sala (planos diária e mensal) com regras de confirmação, cancelamento e estorno
-- Controle de acesso pela **catraca**, com relatórios diário, mensal e anual
-- **Caixa**, extratos, nota fiscal e balanço mensal restrito ao administrador
-- **Lojinha e lanchonete** com catálogo, estoque e pedidos
-- Padrões e conceitos aplicados: herança, classes abstratas, polimorfismo, interfaces, **Proxy**, fachada, `Comparator`, `Iterator` e persistência em **JSON** com Gson
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
-![Gson](https://img.shields.io/badge/Gson-JSON-4285F4?style=flat-square)
 
 ## 📊 Estatísticas do GitHub
 
@@ -56,7 +34,7 @@ Sistema de gerenciamento de academia em **Java**, feito para a disciplina de Pro
 </div>
 
 
-## 📫 Vamos conversar?
+##  Vamos conversar?
 
 <div align="center">
 
