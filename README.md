@@ -1,4 +1,10 @@
-# Eae! Matheus na área! 😉
+<div align="center"> 
+# Matheus Cordeiro Magalhães
+Estudante de Sistemas de Informação UFVJM
+</div>
+
+
+## Eae! Matheus na área! 😉
 <div align="center"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/94.gif" width="150" alt="Gengar shiny animado" />
 </div>
 
@@ -35,7 +41,7 @@ No momento procuro estagiar e praticar atividades na área para iniciar minha ca
 
 ---
 
-## Tecnologias e ferramentas
+### Tecnologias e ferramentas
 
 <div align="center">
 
@@ -45,7 +51,7 @@ No momento procuro estagiar e praticar atividades na área para iniciar minha ca
 
 </div>
 
-## Vamos conversar?
+#### Vamos conversar?
 
 <div align="center">
 
