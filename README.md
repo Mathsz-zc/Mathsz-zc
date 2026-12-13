@@ -3,19 +3,12 @@
   <strong>Sistemas de Informação · UFVJM 
 </p>
 
-## Eae! Matheus na área! 😉
 <div align="center"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/94.gif" width="150" alt="Gengar shiny animado" />
 </div>
 
               
 
-
-
-<div align="center">
-
-
-</div>
-
+## Eae! Matheus na área! 😉
 Me chamo Matheus, atualmente estudo na faculdade de Sistemas de Informação na UFVJM localizada em Diamantina MG.
 Amante da tecnologia estou sempre em busca de novos conhecimentos e ideias, procurando novos desafios para aprimorar minhas skills.
 No momento procuro estagiar e praticar atividades na área para iniciar minha carreira profissional.
