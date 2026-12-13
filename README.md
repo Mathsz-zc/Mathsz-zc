@@ -13,7 +13,7 @@
 
 Me chamo Matheus, atualmente estudo na faculdade de Sistemas de Informação na UFVJM localizada em Diamantina MG.
 Amante da tecnologia estou sempre em busca de novos conhecimentos e ideias, procurando novos desafios para aprimorar minhas skills.
-No momento sem experiências relevantes, mas procuro contornar esta situação.
+No momento procuro estagiar e praticar atividades na área para iniciar minha carreira profissional.
 
 
 <div align="center">
