@@ -9,15 +9,15 @@
               
 
 ## Eae! Matheus na área! 
-Me chamo Matheus, atualmente estudo na faculdade de Sistemas de Informação na UFVJM localizada em Diamantina MG.
-Amante da tecnologia estou sempre em busca de novos conhecimentos e ideias, procurando novos desafios para aprimorar minhas skills.
-No momento procuro estagiar e praticar atividades na área para iniciar minha carreira profissional.
+Me chamo Matheus, atualmente sou estudante de Sistemas de Informação na UFVJM localizada em Diamantina MG.
+Me interesso muito por back end, mas não tenho objeções quanto ao front end. Não tenho preferencias com linguagem, mas até o momento estou mais familiarizado com o java.
+Procuro sempre me atualizar das novas tecnologias e no momento busco participar de atividades e experiências que possam acrescentar meu conhecimento.
 
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Mathsz-zc&show_icons=true&theme=tokyonight&hide_border=true" alt="Estatísticas" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mathsz-zc&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Mathsz-zc&show_icons=true&theme=ayu&hide_border=true" alt="Estatísticas" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mathsz-zc&layout=compact&theme=ayu&hide_border=true" alt="Linguagens mais usadas" />
 
 </div>
 
@@ -49,15 +49,5 @@ No momento procuro estagiar e praticar atividades na área para iniciar minha ca
 
 [![GitHub](https://img.shields.io/badge/GitHub-Mathsz--zc-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mathsz-zc)
 </div>
-<div align="right">
-<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/553.gif" width="150" alt="Krookodile animado" />
-</div>
-<!-- Descomente e ajuste para adicionar outros contatos:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-seu--perfil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-PERFIL/)
-[![E-mail](https://img.shields.io/badge/E--mail-seu@email.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:seu@email.com)
--->
-
-<br/>
 
 
-</div>
