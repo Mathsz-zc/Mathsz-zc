@@ -5,28 +5,20 @@ Me interesso muito por back end, mas não tenho objeções quanto ao front end. 
 Procuro sempre me atualizar das novas tecnologias e no momento busco participar de atividades e experiências que possam acrescentar meu conhecimento.
 ## Connect with me
 
-<div>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Mathsz--zc-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mathsz-zc)
+<div> 
+  <a href = "mailto:matheuscordeiro1711@gmail.com"><img src="https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
+  <a href="www.linkedin.com/in/matheus-cordeiro-magalhães-3646a12a4" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
+
+## My Stack  
 </div>
-
-<div>
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Mathsz-zc&show_icons=true&theme=ayu&hide_border=true" alt="Estatísticas" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mathsz-zc&layout=compact&theme=ayu&hide_border=true" alt="Linguagens mais usadas" />
-
+<div style="display: inline_block"><br>
+  <img align="center" alt="Rafa-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
+  <img align="center" alt="Rafa-Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
+  <img align="center" alt="Rafa-React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
+  <img align="center" alt="Rafa-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
+  <img align="center" alt="Rafa-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
+  <img align="center" alt="Rafa-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
+  <img align="center" alt="Rafa-Csharp" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
 </div>
-
-
-
-## My Stack
-
-<div align="center">
-
- ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)  ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white) ![NetBeans](https://img.shields.io/badge/NetBeans-1B6AC6?style=flat-square&logo=apachenetbeanside&logoColor=white) 
-
-</div>
-
-
-
 
