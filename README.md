@@ -5,6 +5,8 @@ Me interesso muito por back end, mas não tenho objeções quanto ao front end. 
 Procuro sempre me atualizar das novas tecnologias e no momento busco participar de atividades e experiências que possam acrescentar meu conhecimento.
 
 #
+<br>
+
 ## Connect with me
 <div> 
   <a href = "mailto:matheuscordeiro1711@gmail.com"><img src="https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
