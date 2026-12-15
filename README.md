@@ -6,16 +6,16 @@ Procuro sempre me atualizar das novas tecnologias e no momento busco participar 
 #
 <br>
 
-## Connect with me
-<div> 
-  <a href = "mailto:matheuscordeiro1711@gmail.com"><img src="https://img.shields.io/badge/-Gmail-000?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="www.linkedin.com/in/matheus-cordeiro-3646a12a4" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
+<h3 align="left">Connect with me!</h3>
+
+[![E-mail](https://img.shields.io/badge/-Email-000?style=for-the-badge&logo=microsoft-outlook&logoColor=FF00F6&color:FFF)](mailto:matheuscordeiro1711@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=FF00F6&color:FFF)](www.linkedin.com/in/matheus-cordeiro-3646a12a4)
 <br>
 <br>
   
 </div>
 
-## My Stack  
+<h3 align="left">My Stack . . . . .</h3>  
 <div style="display: inline_block"><br>
   <img align="center" alt="Teu-rust" height="45" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg">
   <img align="center" alt="Teu-sql" height="45" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg">
