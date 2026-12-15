@@ -1,6 +1,6 @@
 <br>
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Silkscreen&weight=400&size=40&pause=1000&color=7E0B96&width=600&lines=Booting+.+.+.+.+.+.+.+.+.+.;Eae!+Matheus+na+%C3%A1rea!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Silkscreen&weight=400&size=35&pause=1000&color=7E0B96&width=600&lines=Booting+.+.+.+.+.+.+.+.+.+.;Eae!+Matheus+na+%C3%A1rea!" alt="Typing SVG" />
 </a>
 
 ---
