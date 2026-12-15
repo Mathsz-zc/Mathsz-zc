@@ -16,8 +16,8 @@ Procuro sempre me atualizar das novas tecnologias e no momento busco participar 
   Connect with me! 
 </h3>
 
-[![E-mail](https://img.shields.io/badge/-Email-000?style=for-the-badge&logo=microsoft-outlook&logoColor=7E0B96&color=000)](mailto:matheuscordeiro1711@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=7E0B96&color=000)](https://www.linkedin.com/in/matheus-cordeiro-3646a12a4)
+[![E-mail](./src/email.svg)](mailto:matheuscordeiro1711@gmail.com)
+[![LinkedIn](./src/link.svg)](https://www.linkedin.com/in/matheus-cordeiro-3646a12a4)
 
 <br>
 
