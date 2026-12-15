@@ -16,8 +16,8 @@ Procuro sempre me atualizar das novas tecnologias e no momento busco participar 
   Connect with me! 
 </h3>
 
-[![E-mail](./src/email.svg)](mailto:matheuscordeiro1711@gmail.com)
-[![LinkedIn](./src/link.svg)](https://www.linkedin.com/in/matheus-cordeiro-3646a12a4)
+[![E-mail](./src/email-svg.svg)](mailto:matheuscordeiro1711@gmail.com)
+[![LinkedIn](./src/link-svg.svg)](https://www.linkedin.com/in/matheus-cordeiro-3646a12a4)
 
 <br>
 
