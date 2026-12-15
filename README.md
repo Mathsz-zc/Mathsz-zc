@@ -8,7 +8,7 @@
 
               
 
-## Eae! Matheus na área! 😉
+## Eae! Matheus na área! 
 Me chamo Matheus, atualmente estudo na faculdade de Sistemas de Informação na UFVJM localizada em Diamantina MG.
 Amante da tecnologia estou sempre em busca de novos conhecimentos e ideias, procurando novos desafios para aprimorar minhas skills.
 No momento procuro estagiar e praticar atividades na área para iniciar minha carreira profissional.
@@ -16,8 +16,8 @@ No momento procuro estagiar e praticar atividades na área para iniciar minha ca
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Mathsz-zc&show_icons=true&theme=tokyonight&hide_border=true" alt="Estatísticas" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mathsz-zc&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Mathsz-zc&show_icons=true&theme=tokyonight&hide_border=true" alt="Estatísticas" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mathsz-zc&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" />
 
 </div>
 
