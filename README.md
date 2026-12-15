@@ -10,6 +10,7 @@ Me interesso muito por back end, não tenho preferências com linguagem, mas at�
 Procuro sempre me atualizar das novas tecnologias e no momento busco participar de atividades e experiências que possam acrescentar meu conhecimento.
 
 ---
+<img aling="right" alt="" height="198px" src="./scr/arte.gif">
 
 <h3 align="left">
   Connect with me! 
