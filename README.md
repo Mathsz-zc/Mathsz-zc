@@ -9,7 +9,7 @@ Procuro sempre me atualizar das novas tecnologias e no momento busco participar 
 ## Connect with me
 <div> 
   <a href = "mailto:matheuscordeiro1711@gmail.com"><img src="https://img.shields.io/badge/-Gmail-000?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="www.linkedin.com/in/matheus-cordeiro-magalhães-3646a12a4" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
+  <a href="www.linkedin.com/in/matheus-cordeiro-3646a12a4" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
 <br>
 <br>
   
