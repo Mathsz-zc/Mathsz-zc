@@ -19,7 +19,7 @@ Procuro sempre me atualizar das novas tecnologias e no momento busco participar 
 [![E-mail](./src/link-svg.svg)](mailto:matheuscordeiro1711@gmail.com)
 [![LinkedIn](./src/email-svg.svg)](https://www.linkedin.com/in/matheus-cordeiro-3646a12a4)
 
-<br>
+
 
 <h3 align="left">
   My Stack . . . . . 
@@ -33,3 +33,32 @@ Procuro sempre me atualizar das novas tecnologias e no momento busco participar 
   <img align="center" alt="Teu-Java" height="40" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg">
   <img align="center" alt="Rafa-Python" height="40" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
 </div>
+
+<br/>
+<br/>
+
+<h3 align="left">GitHub Stats</h3>
+
+<p>
+  <img 
+    align="left" 
+    alt="GitHub Stats" 
+    height="180" 
+    style="padding-right: 10px;" 
+    src="https://gitstatsfork-fkrf.vercel.app/api?username=Mathsz-zc&show_icons=true&locale=pt-br&commits_year=2026&hide=contribs&cache_seconds=21600&bg_color=000000&title_color=7E0B96&text_color=7E0B96&icon_color=7E0B96&border_color=7E0B96&ring_color=7E0B96&custom_title=My%20GitHub%20Statistics"
+  />
+
+<img 
+      align="left" 
+      alt="GitHub Stats" 
+      height="250" 
+      src="https://gitstatsfork-fkrf.vercel.app/api/top-langs/?username=Mathsz-zc&layout=compact&custom_title=Stack&langs_count=8&bg_color=000000&title_color=7E0B96&text_color=7E0B96&icon_color=7E0B96&border_color=7E0B96&ring_color=7E0B96" 
+  />
+
+</p>
+
+<picture align="center">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/paulopontodev/paulopontodev/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/paulopontodev/paulopontodev/output/github-contribution-grid-snake-dark.svg">
+  <img align="center" alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/paulopontodev/paulopontodev/output/github-contribution-grid-snake.svg">
+</picture>
