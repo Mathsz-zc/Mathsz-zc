@@ -7,12 +7,12 @@
 
 Me chamo Matheus, atualmente sou estudante de Sistemas de Informação na UFVJM localizada em Diamantina MG.  
 Me interesso muito por back end, não tenho preferências com linguagem, mas até o momento estou mais familiarizado com o Java.  
-Procuro sempre me atualizar das novas tecnologias e no momento busco participar de atividades e experiências que possam acrescentar meu conhecimento.
+Procuro sempre me atualizar das novas tecnologias e atualmente busco participar de atividades e experiências que possam acrescentar meu conhecimento.
 
 ---
 <img align="right" alt="" height="190px" src="./src/arte2.gif">
 
-<br>
+
 
 <h3 align="left">
   Connect with me! 
