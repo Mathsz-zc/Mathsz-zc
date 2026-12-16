@@ -12,6 +12,8 @@ Procuro sempre me atualizar das novas tecnologias e no momento busco participar 
 ---
 <img align="right" alt="" height="190px" src="./src/arte2.gif">
 
+<br>
+
 <h3 align="left">
   Connect with me! 
 </h3>
